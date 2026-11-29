@@ -33,7 +33,7 @@ function detailFields(html) {
   const t = strip(html);
   const v = t.match(/Total Property Value\|\s*(\$[\d,]+(?:\.\d+)?)/);
   const r = t.match(/(\$[\d,]+(?:\.\d+)?)\|\s*Monthly Rent/);
-  return { valuation: v ? v[1] : null, monthlyRent: r ? r[1] : null };
+  return { valuation: v ? v[1] : null, monthlyRent: r ? r[1] : null, notPaying: /Not paying rent right now/i.test(t) };
 }
 function set(rec, key, val, label) {
   if (val == null || rec[key] === val) return;
@@ -80,6 +80,8 @@ async function lofty(grid) {
       const d = detailFields(await r.text());
       if (d.valuation) set(rec, "valuation", d.valuation);
       if (d.monthlyRent) set(rec, "monthlyRent", d.monthlyRent);
+      if (d.notPaying) set(rec, "rentNote", 'Lofty page: "Not paying rent right now"');
+      else if (rec.rentNote) { report.changed.push(`${rec.platform} ${rec.name}: rentNote cleared`); delete rec.rentNote; }
     } catch (e) {
       report.warnings.push(String(e.message)); if (/THROTTLED/.test(e.message)) throttled = true;
     }

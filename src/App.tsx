@@ -46,6 +46,7 @@ type Listing = {
   assetSource?: string;
   asset?: string;
   monthlyRent?: string;
+  rentNote?: string;
   valuation: string | null;
   rawMetrics: string | null;
   photo: string;
@@ -70,7 +71,6 @@ const REFRESHED = dayFmt(
 const N_LOFTY = LISTINGS.filter((l) => l.platform === "Lofty").length;
 const N_OCEAN = LISTINGS.filter((l) => l.platform === "Oceanpoint").length;
 const N_ALL = LISTINGS.length;
-const N_OCEAN_MISSING = Math.max(0, meta.oceanpointReported - N_OCEAN);
 const valuationNumber = (v: string | null) =>
   v ? Number(v.replace(/[^0-9.]/g, "")) : 0;
 /** Stated gross rent vs published value for a listing; null when the
@@ -78,6 +78,7 @@ const valuationNumber = (v: string | null) =>
 const impliedYieldFor = (l: Listing): number | null => {
   const lv = valuationNumber(l.valuation);
   const lr = l.monthlyRent ? Number(l.monthlyRent.replace(/[^0-9.]/g, "")) : 0;
+  if (l.rentNote) return null;
   return lv > 0 && lr > 0 ? (lr * 12 * 100) / lv : null;
 };
 /** Rate display with meaningful decimals only: 8 stays "8", 3.95 stays
@@ -183,7 +184,7 @@ function PropertyBadges({ listing: l }: { listing: Listing }) {
   );
 }
 const ELIGIBILITY_NOTE =
-  `Last updated: ${REFRESHED}. ${N_LOFTY} Lofty listings and ${N_OCEAN} Oceanpoint listings collected from their catalogs. Oceanpoint reports ${meta.oceanpointReported} properties; ${N_OCEAN_MISSING} are not captured in this view, so coverage is incomplete. Quotes and status can change. Platform terms below are checked separately from property metrics. Exact order minimums and full property costs remain unverified.`;
+  `Last updated: ${REFRESHED}. ${N_LOFTY} Lofty listings and ${N_OCEAN} Oceanpoint listings collected from their catalogs. Oceanpoint's marketplace header shows ${meta.oceanpointReported} properties but its list renders ${N_OCEAN}; ${N_OCEAN} are captured here and the gap is unresolved, so coverage is incomplete. Quotes and status can change. Platform terms below are checked separately from property metrics. Exact order minimums and full property costs remain unverified.`;
 
 type Term = { label: string; value: string };
 function termsFor(l: Listing): Term[] {
@@ -1159,6 +1160,12 @@ export function App() {
                         <div>
                           <dt>Monthly rent (Lofty)</dt>
                           <dd>{l.monthlyRent}</dd>
+                        </div>
+                      )}
+                      {l.platform === "Lofty" && l.rentNote && (
+                        <div>
+                          <dt>Rent status (Lofty)</dt>
+                          <dd>{l.rentNote}</dd>
                         </div>
                       )}
                     </dl>
@@ -2325,7 +2332,7 @@ export function App() {
                   Oceanpoint's live marketplaces and refreshed on {REFRESHED}. They are dated
                   records, not live offers or independently verified
                   investment advice. Oceanpoint
-                  coverage is incomplete: {N_OCEAN} captured against {meta.oceanpointReported} reported. Check
+                  coverage is incomplete: {N_OCEAN} captured, while Oceanpoint's header shows {meta.oceanpointReported} (the gap is unresolved). Check
                   the source for current availability, terms and eligibility.
                 </p>
               </div>
