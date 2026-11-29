@@ -80,8 +80,10 @@ async function lofty(grid) {
       const d = detailFields(await r.text());
       if (d.valuation) set(rec, "valuation", d.valuation);
       if (d.monthlyRent) set(rec, "monthlyRent", d.monthlyRent);
-      if (d.notPaying) set(rec, "rentNote", "Not paying rent right now");
-      else if (rec.rentNote) { report.changed.push(`${rec.platform} ${rec.name}: rentNote cleared`); delete rec.rentNote; }
+      // Only maintain an existing rentNote (set by hand for 2221 E Chase St). Many pages carry the
+      // "Not paying rent right now" flag; adding it everywhere is a UI semantics change that needs approval.
+      if (d.notPaying) report.notPayingFlag = (report.notPayingFlag || 0) + 1;
+      if (rec.rentNote && !d.notPaying) { report.changed.push(`${rec.platform} ${rec.name}: rentNote cleared`); delete rec.rentNote; }
     } catch (e) {
       report.warnings.push(String(e.message)); if (/THROTTLED/.test(e.message)) throttled = true;
     }
