@@ -72,7 +72,7 @@
     "photo": "lofty-4.jpg",
     "rawMetrics": "$39.14/share · 10.5% avg yield · 21% Undervalued",
     "valuation": "$2,367,550",
-    "monthlyRent": "$8,057.34",
+    "monthlyRent": "$12,557.47",
     "checkedAt": "2026-11-29"
   },
   {
@@ -338,7 +338,7 @@
     "photo": "lofty-18.jpg",
     "rawMetrics": "$48.50/share · 17.6% avg yield · 3% Undervalued",
     "valuation": "$432,650",
-    "monthlyRent": "$4,669.22",
+    "monthlyRent": "$5,163.47",
     "checkedAt": "2026-11-29"
   },
   {
@@ -376,7 +376,7 @@
     "photo": "lofty-20.jpg",
     "rawMetrics": "$41.98/share · 13.1% avg yield · 2% Undervalued",
     "valuation": "$637,700",
-    "monthlyRent": "$420.00",
+    "monthlyRent": "$3,370.00",
     "checkedAt": "2026-11-29"
   },
   {
@@ -452,7 +452,7 @@
     "photo": "lofty-24.jpg",
     "rawMetrics": "$40.21/share · 9.5% avg yield · 14% Undervalued",
     "valuation": "$148,900",
-    "monthlyRent": "$1,660.00",
+    "monthlyRent": "$1,100.00",
     "checkedAt": "2026-11-29"
   },
   {
@@ -642,7 +642,7 @@
     "photo": "lofty-34.jpg",
     "rawMetrics": "$49.22/share · 12.6% avg yield · 10% Undervalued",
     "valuation": "$1,352,100",
-    "monthlyRent": "$12,172.00",
+    "monthlyRent": "$12,322.00",
     "checkedAt": "2026-11-29"
   },
   {
@@ -680,7 +680,7 @@
     "photo": "lofty-36.jpg",
     "rawMetrics": "$49.99/share · 6.4% avg yield · 23% Overvalued",
     "valuation": "$503,900",
-    "monthlyRent": "$2,934.21",
+    "monthlyRent": "$2,962.71",
     "checkedAt": "2026-11-29"
   },
   {
@@ -851,7 +851,7 @@
     "photo": "lofty-45.jpg",
     "rawMetrics": "$49.94/share · 5.9% avg yield · 0.11% Undervalued",
     "valuation": "$191,300",
-    "monthlyRent": "$1,548.21",
+    "monthlyRent": "$1,410.09",
     "checkedAt": "2026-11-29"
   },
   {
@@ -1535,7 +1535,7 @@
     "photo": "lofty-81.jpg",
     "rawMetrics": "$49.80/share · 11.8% avg yield · 0.40% Undervalued",
     "valuation": "$562,800",
-    "monthlyRent": "$3,286.11",
+    "monthlyRent": "$3,796.83",
     "checkedAt": "2026-11-29"
   },
   {
@@ -1612,7 +1612,7 @@
     "rawMetrics": null,
     "valuation": "$23,000",
     "asset": "BSPT-OCN-0",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 86,
@@ -1632,7 +1632,7 @@
     "rawMetrics": null,
     "valuation": "$950,000",
     "asset": "BSPT-OCN-1",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 87,
@@ -1652,7 +1652,7 @@
     "rawMetrics": null,
     "valuation": "$764,000",
     "asset": "BSPT-OCN-15",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 88,
@@ -1672,7 +1672,7 @@
     "rawMetrics": null,
     "valuation": "$705,000",
     "asset": "BSPT-OCN-3",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 89,
@@ -1692,7 +1692,7 @@
     "rawMetrics": null,
     "valuation": "$1,170,000",
     "asset": "BSPT-OCN-25",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 90,
@@ -1712,7 +1712,7 @@
     "rawMetrics": null,
     "valuation": "$2,175,000",
     "asset": "BSPT-OCN-16",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 91,
@@ -1732,7 +1732,7 @@
     "rawMetrics": null,
     "valuation": "$475,000",
     "asset": "BSPT-OCN-11",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 92,
@@ -1752,7 +1752,7 @@
     "rawMetrics": null,
     "valuation": "$1,475,000",
     "asset": "BSPT-OCN-10",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 93,
@@ -1772,7 +1772,7 @@
     "rawMetrics": null,
     "valuation": "$2,650,000",
     "asset": "BSPT-OCN-9",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 94,
@@ -1792,7 +1792,7 @@
     "rawMetrics": null,
     "valuation": "$640,000",
     "asset": "BSPT-OCN-4",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 95,
@@ -1812,7 +1812,7 @@
     "rawMetrics": null,
     "valuation": "$540,000",
     "asset": "BSPT-OCN-2",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 96,
@@ -1832,7 +1832,7 @@
     "rawMetrics": null,
     "valuation": "$1,190,000",
     "asset": "BSPT-OCN-5",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 97,
@@ -1852,7 +1852,7 @@
     "rawMetrics": null,
     "valuation": "$279,411",
     "asset": "BSPT-OCN-44",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 98,
@@ -1872,7 +1872,7 @@
     "rawMetrics": null,
     "valuation": "$1,805,123",
     "asset": "BSPT-OCN-39",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 99,
@@ -1892,7 +1892,7 @@
     "rawMetrics": null,
     "valuation": "$186,201",
     "asset": "BSPT-OCN-47",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 100,
@@ -1912,7 +1912,7 @@
     "rawMetrics": null,
     "valuation": "$692,197",
     "asset": "BSPT-OCN-46",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 101,
@@ -1932,7 +1932,7 @@
     "rawMetrics": null,
     "valuation": "$262,821",
     "asset": "BSPT-OCN-45",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 102,
@@ -1952,7 +1952,7 @@
     "rawMetrics": null,
     "valuation": "$204,756",
     "asset": "BSPT-OCN-43",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 103,
@@ -1972,7 +1972,7 @@
     "rawMetrics": null,
     "valuation": "$249,396",
     "asset": "BSPT-OCN-42",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 104,
@@ -1992,7 +1992,7 @@
     "rawMetrics": null,
     "valuation": "$234,880",
     "asset": "BSPT-OCN-41",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   {
     "id": 105,
@@ -2012,6 +2012,6 @@
     "rawMetrics": null,
     "valuation": "$184,236",
     "asset": "BSPT-OCN-40",
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   }
 ]
