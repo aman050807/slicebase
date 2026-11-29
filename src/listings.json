@@ -92,7 +92,8 @@
     "rawMetrics": "$13.54/share · 4.1% avg yield · 42% Undervalued",
     "valuation": "$371,050",
     "monthlyRent": "$9,491.26",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 6,
@@ -130,7 +131,8 @@
     "rawMetrics": "$50.00/share · 2.2% avg yield · 36% Overvalued",
     "valuation": "$394,050",
     "monthlyRent": "$2,281.10",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 8,
@@ -149,7 +151,8 @@
     "rawMetrics": "$23.19/share · 12.1% avg yield · 1% Overvalued",
     "valuation": "$761,450",
     "monthlyRent": "$4,148.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 9,
@@ -168,7 +171,8 @@
     "rawMetrics": "$29.95/share · 5.0% avg yield · 2% Overvalued",
     "valuation": "$245,399.33",
     "monthlyRent": "$2,230.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 10,
@@ -263,7 +267,8 @@
     "rawMetrics": "$20.00/share · 11.2% avg yield · 11% Undervalued",
     "valuation": "$627,000",
     "monthlyRent": "$3,280.62",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 15,
@@ -301,7 +306,8 @@
     "rawMetrics": "$37.09/share · 8.9% avg yield · 25% Undervalued",
     "valuation": "$118,300",
     "monthlyRent": "$1,425.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 17,
@@ -320,7 +326,8 @@
     "rawMetrics": "$53.00/share · 5.5% avg yield · 6% Overvalued",
     "valuation": "$80,300",
     "monthlyRent": "$500.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 18,
@@ -358,7 +365,8 @@
     "rawMetrics": "$39.00/share · 14.8% avg yield · 104% Overvalued",
     "valuation": "$286,250",
     "monthlyRent": "$1,208.37",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 20,
@@ -377,7 +385,8 @@
     "rawMetrics": "$41.98/share · 13.1% avg yield · 2% Undervalued",
     "valuation": "$637,700",
     "monthlyRent": "$3,370.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 21,
@@ -396,7 +405,8 @@
     "rawMetrics": "$18.40/share · 3.2% avg yield · 53% Undervalued",
     "valuation": "$1,963,650",
     "monthlyRent": "$11,125.65",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 22,
@@ -415,7 +425,8 @@
     "rawMetrics": "$28.95/share · 11.8% avg yield · 42% Undervalued",
     "valuation": "$375,750",
     "monthlyRent": "$16,481.78",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 23,
@@ -453,7 +464,8 @@
     "rawMetrics": "$40.21/share · 9.5% avg yield · 14% Undervalued",
     "valuation": "$148,900",
     "monthlyRent": "$1,100.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 25,
@@ -472,7 +484,8 @@
     "rawMetrics": "$48.46/share · 5.5% avg yield · 12% Undervalued",
     "valuation": "$129,422.93",
     "monthlyRent": "$1,200.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 26,
@@ -529,7 +542,8 @@
     "rawMetrics": "$47.94/share · 7.0% avg yield · 33% Undervalued",
     "valuation": "$97,450",
     "monthlyRent": "$1,110.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 29,
@@ -567,7 +581,8 @@
     "rawMetrics": "$23.99/share · 6.5% avg yield · 15% Undervalued",
     "valuation": "$236,850",
     "monthlyRent": "$1,914.72",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 31,
@@ -682,7 +697,8 @@
     "rawMetrics": "$49.99/share · 6.4% avg yield · 23% Overvalued",
     "valuation": "$503,900",
     "monthlyRent": "$2,962.71",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 37,
@@ -701,7 +717,8 @@
     "rawMetrics": "$41.00/share · 9.8% avg yield · 48% Overvalued",
     "valuation": "$923,050",
     "monthlyRent": "$4,504.98",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 38,
@@ -720,7 +737,8 @@
     "rawMetrics": "$44.99/share · 7.3% avg yield · 8% Undervalued",
     "valuation": "$142,700",
     "monthlyRent": "$1,266.80",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 39,
@@ -815,7 +833,8 @@
     "rawMetrics": "$29.00/share · 9.0% avg yield · 32% Undervalued",
     "valuation": "$924,600",
     "monthlyRent": "$6,040.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 44,
@@ -834,7 +853,8 @@
     "rawMetrics": "$50.00/share · 12.3% avg yield · 8% Overvalued",
     "valuation": "$190,200",
     "monthlyRent": "$1,500.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 45,
@@ -891,7 +911,8 @@
     "rawMetrics": "$14.39/share · 8.4% avg yield · 45% Overvalued",
     "valuation": "$3,493,600",
     "monthlyRent": "$13,592.20",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 48,
@@ -929,7 +950,8 @@
     "rawMetrics": "$48.48/share · 1.8% avg yield · 15% Undervalued",
     "valuation": "$127,050",
     "monthlyRent": "$1,345.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 50,
@@ -948,7 +970,8 @@
     "rawMetrics": "$35.90/share · 7.2% avg yield · 32% Undervalued",
     "valuation": "$122,677.8",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 51,
@@ -967,7 +990,8 @@
     "rawMetrics": "$14.48/share · 4.2% avg yield · 72% Undervalued",
     "valuation": "$145,264.88",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 52,
@@ -1005,7 +1029,8 @@
     "rawMetrics": "$16.50/share · 2.1% avg yield · 67% Undervalued",
     "valuation": "$105,952.32",
     "monthlyRent": "$973.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 54,
@@ -1024,7 +1049,8 @@
     "rawMetrics": "$16.09/share · 3.5% avg yield · 67% Undervalued",
     "valuation": "$755,388",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 55,
@@ -1043,7 +1069,8 @@
     "rawMetrics": "$24.99/share · 7.7% avg yield · 48% Undervalued",
     "valuation": "$130,109.98",
     "monthlyRent": "$1,275.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 56,
@@ -1082,7 +1109,8 @@
     "rawMetrics": "$16.50/share · 4.0% avg yield · 14% Undervalued",
     "valuation": "$331,176.98",
     "monthlyRent": "$2,798.50",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 58,
@@ -1120,7 +1148,8 @@
     "rawMetrics": "$29.99/share · 9.8% avg yield · 23% Undervalued",
     "valuation": "$457,450",
     "monthlyRent": "$2,800.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 60,
@@ -1139,7 +1168,8 @@
     "rawMetrics": "$19.99/share · 2.9% avg yield · 60% Undervalued",
     "valuation": "$304,860",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 61,
@@ -1177,7 +1207,8 @@
     "rawMetrics": "$10.73/share · 3.7% avg yield · 78% Undervalued",
     "valuation": "$194,100",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 63,
@@ -1252,7 +1283,8 @@
     "rawMetrics": "$24.40/share · 4.5% avg yield · 51% Undervalued",
     "valuation": "$91,604.08",
     "monthlyRent": "$950.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 67,
@@ -1271,7 +1303,8 @@
     "rawMetrics": "$50.00/share · 5.3% avg yield · 25% Undervalued",
     "valuation": "$104,100",
     "monthlyRent": "$1,100.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 68,
@@ -1290,7 +1323,8 @@
     "rawMetrics": "$29.22/share · 1.9% avg yield · 29% Undervalued",
     "valuation": "$212,100",
     "monthlyRent": "$2,245.62",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 69,
@@ -1309,7 +1343,8 @@
     "rawMetrics": "$37.46/share · 9.3% avg yield · 12% Undervalued",
     "valuation": "$402,500",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 70,
@@ -1328,7 +1363,8 @@
     "rawMetrics": "$11.48/share · 7.5% avg yield · 74% Undervalued",
     "valuation": "$94,861",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 71,
@@ -1385,7 +1421,8 @@
     "rawMetrics": "$13.90/share · 2.7% avg yield · 72% Undervalued",
     "valuation": "$153,250",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 74,
@@ -1404,7 +1441,8 @@
     "rawMetrics": "$40.50/share · 5.1% avg yield · 28% Undervalued",
     "valuation": "$74,940",
     "monthlyRent": "$1,050.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 75,
@@ -1423,7 +1461,8 @@
     "rawMetrics": "$20.00/share · 9.0% avg yield · 54% Undervalued",
     "valuation": "$733,450",
     "monthlyRent": "$1,865.76",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 76,
@@ -1442,7 +1481,8 @@
     "rawMetrics": "$26.50/share · 2.4% avg yield · 47% Undervalued",
     "valuation": "$187,697.91",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 77,
@@ -1461,7 +1501,8 @@
     "rawMetrics": "$23.74/share · 9.4% avg yield · 48% Undervalued",
     "valuation": "$453,450",
     "monthlyRent": "$2,400.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 78,
@@ -1480,7 +1521,8 @@
     "rawMetrics": "$28.46/share · 2.6% avg yield · 32% Undervalued",
     "valuation": "$279,236.7",
     "monthlyRent": "$1,895.50",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 79,
@@ -1499,7 +1541,8 @@
     "rawMetrics": "$22.48/share · 2.4% avg yield · 41% Undervalued",
     "valuation": "$131,033.63",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 80,
@@ -1537,7 +1580,8 @@
     "rawMetrics": "$49.80/share · 11.8% avg yield · 0.40% Undervalued",
     "valuation": "$562,800",
     "monthlyRent": "$3,796.83",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 82,
@@ -1574,7 +1618,8 @@
     "rawMetrics": "$53.40/share · 7.6% avg yield · 6% Overvalued",
     "valuation": "$82,732.16",
     "monthlyRent": "$239.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 84,
@@ -1593,7 +1638,8 @@
     "rawMetrics": "$50.00/share · 3.9% avg yield · Fairly valued",
     "valuation": "$137,250",
     "monthlyRent": "$0.00",
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-11-29",
+    "rentNote": "Not paying rent right now"
   },
   {
     "id": 85,

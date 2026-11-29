@@ -7,6 +7,7 @@
 // sweeps without the listing; a failed/partial sweep changes nothing.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
+import { rentStatus, NOT_PAYING_TEXT } from "./lib/rent-status.mjs";
 const arg = (k) => { const i = process.argv.indexOf(k); return i > -1 ? process.argv[i + 1] : null; };
 const DRY = process.argv.includes("--dry");
 const root = new URL("../", import.meta.url).pathname;
@@ -33,7 +34,7 @@ function detailFields(html) {
   const t = strip(html);
   const v = t.match(/Total Property Value\|\s*(\$[\d,]+(?:\.\d+)?)/);
   const r = t.match(/(\$[\d,]+(?:\.\d+)?)\|\s*Monthly Rent/);
-  return { valuation: v ? v[1] : null, monthlyRent: r ? r[1] : null, notPaying: /Not paying rent right now/i.test(t) };
+  return { valuation: v ? v[1] : null, monthlyRent: r ? r[1] : null, status: rentStatus(html) };
 }
 function set(rec, key, val, label) {
   if (val == null || rec[key] === val) return;
@@ -80,10 +81,11 @@ async function lofty(grid) {
       const d = detailFields(await r.text());
       if (d.valuation) set(rec, "valuation", d.valuation);
       if (d.monthlyRent) set(rec, "monthlyRent", d.monthlyRent);
-      // Only maintain an existing rentNote (set by hand for 2221 E Chase St). Many pages carry the
-      // "Not paying rent right now" flag; adding it everywhere is a UI semantics change that needs approval.
-      if (d.notPaying) report.notPayingFlag = (report.notPayingFlag || 0) + 1;
-      if (rec.rentNote && !d.notPaying) { report.changed.push(`${rec.platform} ${rec.name}: rentNote cleared`); delete rec.rentNote; }
+      // Rent status comes from the page's own Financials banner. Unknown pages change nothing.
+      if (d.status === "unpaid") set(rec, "rentNote", NOT_PAYING_TEXT);
+      else if (d.status === "paid" && rec.rentNote) { report.changed.push(`${rec.platform} ${rec.name}: rentNote cleared`); delete rec.rentNote; }
+      else if (d.status === "unknown") report.warnings.push("rent status unknown, left as is: " + rec.name);
+      report.rentStatus = report.rentStatus || { unpaid: 0, paid: 0, unknown: 0 }; report.rentStatus[d.status]++;
     } catch (e) {
       report.warnings.push(String(e.message)); if (/THROTTLED/.test(e.message)) throttled = true;
     }
