@@ -80,7 +80,7 @@ async function lofty(grid) {
       const d = detailFields(await r.text());
       if (d.valuation) set(rec, "valuation", d.valuation);
       if (d.monthlyRent) set(rec, "monthlyRent", d.monthlyRent);
-      if (d.notPaying) set(rec, "rentNote", 'Lofty page: "Not paying rent right now"');
+      if (d.notPaying) set(rec, "rentNote", "Not paying rent right now");
       else if (rec.rentNote) { report.changed.push(`${rec.platform} ${rec.name}: rentNote cleared`); delete rec.rentNote; }
     } catch (e) {
       report.warnings.push(String(e.message)); if (/THROTTLED/.test(e.message)) throttled = true;

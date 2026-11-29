@@ -1165,7 +1165,7 @@ export function App() {
                       {l.platform === "Lofty" && l.rentNote && (
                         <div>
                           <dt>Rent status (Lofty)</dt>
-                          <dd>{l.rentNote}</dd>
+                          <dd style={{ overflowWrap: "anywhere" }}>{l.rentNote}</dd>
                         </div>
                       )}
                     </dl>
