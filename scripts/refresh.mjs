@@ -115,7 +115,7 @@ async function lofty(grid) {
       const d = detailFields(html);
       const m = raw ? raw[0] : null;
       listings.push({ id, name, platform: "Lofty", city: loc ? loc[1] : "", type: type || "Property", min: null, yieldPct: null, status: "Source listing",
-        quote: m ? m.match(/^\$[\d,.]+\/share/)[0] : "Not shown", yieldLabel: "avg yield", yieldText: "Not shown",
+        quote: m ? m.match(/^\$[\d,.]+\/share/)[0] : "Not shown", yieldLabel: "avg yield", yieldText: "Not shown", yieldVerified: false,
         source: url, photo, rawMetrics: m, valuation: d.valuation, monthlyRent: d.monthlyRent, checkedAt: today });
       report.added.push(name);
     } catch (e) { report.warnings.push("new listing failed: " + e.message); }

@@ -42,6 +42,9 @@ type Listing = {
   quote: string;
   yieldLabel: string;
   yieldText: string;
+  /** Lofty only: true once Avg Rental Yield was read from the fully loaded property page. */
+  yieldVerified?: boolean;
+  yieldCurrent?: string;
   source: string;
   assetSource?: string;
   asset?: string;
@@ -73,6 +76,10 @@ const N_OCEAN = LISTINGS.filter((l) => l.platform === "Oceanpoint").length;
 const N_ALL = LISTINGS.length;
 const valuationNumber = (v: string | null) =>
   v ? Number(v.replace(/[^0-9.]/g, "")) : 0;
+/** Yield text to show: Lofty avg yield is shown only once verified against the property page. */
+const yieldShown = (l: Listing): string =>
+  l.platform === "Lofty" && l.yieldVerified !== true ? "Unverified, being re-checked" : l.yieldText;
+
 /** Stated gross rent vs published value for a listing; null when the
  *  listing does not publish both figures. */
 const impliedYieldFor = (l: Listing): number | null => {
@@ -278,7 +285,8 @@ function TermNotes({ listing: l }: { listing: Listing }) {
           <p>
             Figures: stated rent / value is calculated from published monthly
             rent × 12 ÷ property value. Avg yield and the value tag are Lofty's
-            own figures. Our listing data does not state the avg yield's
+            own figures; listings whose avg yield is not yet checked against
+            the property page show "Unverified". Our listing data does not state the avg yield's
             gross/net basis or period. Lofty also lists a separate current yield
             without a published formula. These measures are different, not
             forecasts; a higher yield does not mean lower risk.
@@ -1111,8 +1119,8 @@ export function App() {
                       </div>
                       <div>
                         <dt>{l.platform === "Lofty" && impliedYieldFor(l) != null ? "Annual rent / value" : `${l.yieldLabel} (${l.platform})`}</dt>
-                        <dd>{l.platform === "Lofty" && impliedYieldFor(l) != null ? `${impliedYieldFor(l)!.toFixed(2)}%` : l.yieldText}</dd>
-                        <small>{l.platform === "Lofty" && impliedYieldFor(l) != null ? "Annual rent ÷ property value" : "Platform-published figure"}</small>
+                        <dd>{l.platform === "Lofty" && impliedYieldFor(l) != null ? `${impliedYieldFor(l)!.toFixed(2)}%` : yieldShown(l)}</dd>
+                        <small>{l.platform === "Lofty" && impliedYieldFor(l) != null ? "Annual rent ÷ property value" : l.platform === "Lofty" && l.yieldVerified !== true ? "Lofty avg yield is being re-verified against each property page" : "Platform-published figure"}</small>
                       </div>
                     </dl>
                     <details className="sb-card-details">
@@ -1136,7 +1144,7 @@ export function App() {
                       )}
                       <div>
                         <dt>{l.yieldLabel} (platform&apos;s own)</dt>
-                        <dd>{l.yieldText}</dd>
+                        <dd>{yieldShown(l)}</dd>
                       </div>
                       {l.platform === "Lofty" && loftyValueTag(l) && (
                         <div>
@@ -1295,7 +1303,7 @@ export function App() {
                       </div>
                       <div>
                         <dt>{l.platform === "Lofty" && impliedYieldFor(l) != null ? "Annual rent / value" : `${l.yieldLabel} (${l.platform})`}</dt>
-                        <dd>{l.platform === "Lofty" && impliedYieldFor(l) != null ? `${impliedYieldFor(l)!.toFixed(2)}%` : l.yieldText}</dd>
+                        <dd>{l.platform === "Lofty" && impliedYieldFor(l) != null ? `${impliedYieldFor(l)!.toFixed(2)}%` : yieldShown(l)}</dd>
                       </div>
                       <div>
                         <dt>Property type</dt>
