@@ -5,6 +5,7 @@
 // Rules: never alter platform metrics; keep unparsed fields as they were;
 // never delete records; mark "delisted" only after two consecutive complete
 // sweeps without the listing; a failed/partial sweep changes nothing.
+import { classifySweep } from "./lib/oc-sweep.mjs";
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { rentStatus, NOT_PAYING_TEXT } from "./lib/rent-status.mjs";
@@ -126,20 +127,21 @@ async function lofty(grid) {
 function oceanpoint(grid) {
   const known = listings.filter((l) => l.platform === "Oceanpoint");
   const active = known.filter((l) => !l.delisted);
-  const complete = grid && grid.n === grid.out.length && grid.n >= Math.ceil(active.length * 0.95);
-  if (!complete) { report.platforms.Oceanpoint = "skipped: sweep missing or incomplete"; return false; }
+  const sweep = classifySweep(grid, active.map((l) => l.asset));
+  if (sweep.mode === "none") { report.platforms.Oceanpoint = "skipped: sweep missing or malformed"; return false; }
   const live = new Map(grid.out.map((o) => [o.asset, o]));
   for (const rec of known) {
     const o = live.get(rec.asset);
-    if (!o) {
-      const k = "oc:" + rec.asset; state.missing[k] = (state.missing[k] || 0) + 1;
-      if (state.missing[k] >= 2 && !rec.delisted) { rec.delisted = true; rec.delistedAt = today; report.delisted.push(rec.name); }
-      continue;
-    }
+    if (!o) continue; // absence is never evidence of delisting, keep prior record
     delete state.missing["oc:" + rec.asset];
     if (rec.delisted) { delete rec.delisted; delete rec.delistedAt; report.relisted.push(rec.name); }
     set(rec, "status", o.status); set(rec, "valuation", o.valuation); set(rec, "yieldText", o.apy, "APY");
     rec.checkedAt = today;
+  }
+  if (sweep.mode === "partial") {
+    report.warnings.push("Oceanpoint partial sweep (" + grid.n + " rows), not seen: " + sweep.missing.join(", ") + "; prior records kept, no delisting");
+    report.platforms.Oceanpoint = "partial: " + sweep.missing.length + " not seen, prior data kept";
+    return false; // do not bump the freshness timestamp
   }
   report.platforms.Oceanpoint = "ok";
   return true;
