@@ -126,7 +126,7 @@ async function lofty(grid) {
 function oceanpoint(grid) {
   const known = listings.filter((l) => l.platform === "Oceanpoint");
   const active = known.filter((l) => !l.delisted);
-  const complete = grid && grid.n === grid.out.length && grid.n >= Math.ceil(active.length * 0.8);
+  const complete = grid && grid.n === grid.out.length && grid.n >= Math.ceil(active.length * 0.95);
   if (!complete) { report.platforms.Oceanpoint = "skipped: sweep missing or incomplete"; return false; }
   const live = new Map(grid.out.map((o) => [o.asset, o]));
   for (const rec of known) {
