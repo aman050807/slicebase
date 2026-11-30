@@ -390,14 +390,16 @@
     "status": "Source listing",
     "quote": "$48.50/share",
     "yieldLabel": "avg yield",
-    "yieldText": "17.6%",
+    "yieldText": "17.68%",
     "source": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201",
     "photo": "lofty-18.jpg",
     "rawMetrics": "$48.50/share · 9.3% avg yield",
     "valuation": "$432,650",
     "monthlyRent": "$5,163.47",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "9.34%",
+    "pagePrice": "$49.71/share"
   },
   {
     "id": 19,
@@ -547,7 +549,7 @@
     "status": "Source listing",
     "quote": "$48.46/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.5%",
+    "yieldText": "5.55%",
     "source": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141",
     "photo": "lofty-25.jpg",
     "rawMetrics": "$48.46/share",
@@ -555,7 +557,9 @@
     "monthlyRent": "$1,200.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$49.59/share"
   },
   {
     "id": 26,
@@ -568,14 +572,16 @@
     "status": "Source listing",
     "quote": "$48.50/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.2%",
+    "yieldText": "9.22%",
     "source": "https://www.lofty.ai/property_deal/999-Canyon-Rd_Ogden-UT-84404",
     "photo": "lofty-26.jpg",
     "rawMetrics": "$48.50/share · 5.8% avg yield",
     "valuation": "$543,550",
     "monthlyRent": "$2,250.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "5.85%",
+    "pagePrice": "$49.71/share"
   },
   {
     "id": 27,
@@ -588,14 +594,16 @@
     "status": "Source listing",
     "quote": "$38.96/share",
     "yieldLabel": "avg yield",
-    "yieldText": "6.0%",
+    "yieldText": "6.05%",
     "source": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
     "photo": "lofty-27.jpg",
     "rawMetrics": "$38.96/share · 5.7% avg yield",
     "valuation": "$146,476.9",
     "monthlyRent": "$1,575.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "5.56%",
+    "pagePrice": "$40.95/share"
   },
   {
     "id": 28,
@@ -608,7 +616,7 @@
     "status": "Source listing",
     "quote": "$47.94/share",
     "yieldLabel": "avg yield",
-    "yieldText": "7.0%",
+    "yieldText": "7.05%",
     "source": "https://www.lofty.ai/property_deal/3427-Sturdevant-St_Davenport-IA-52806",
     "photo": "lofty-28.jpg",
     "rawMetrics": "$47.94/share",
@@ -616,7 +624,9 @@
     "monthlyRent": "$1,110.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$49.13/share"
   },
   {
     "id": 29,
@@ -629,14 +639,16 @@
     "status": "Source listing",
     "quote": "$41.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "17.0%",
+    "yieldText": "17.02%",
     "source": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001",
     "photo": "lofty-29.jpg",
     "rawMetrics": "$41.00/share · 1.3% avg yield",
     "valuation": "$295,200",
     "monthlyRent": "$683.12",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "1.38%",
+    "pagePrice": "$42.01/share"
   },
   {
     "id": 30,
@@ -649,7 +661,7 @@
     "status": "Source listing",
     "quote": "$23.99/share",
     "yieldLabel": "avg yield",
-    "yieldText": "6.5%",
+    "yieldText": "6.55%",
     "source": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
     "photo": "lofty-30.jpg",
     "rawMetrics": "$23.99/share",
@@ -657,7 +669,9 @@
     "monthlyRent": "$1,914.72",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$24.58/share"
   },
   {
     "id": 31,
@@ -670,14 +684,16 @@
     "status": "Source listing",
     "quote": "$47.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "17.6%",
+    "yieldText": "17.66%",
     "source": "https://www.lofty.ai/property_deal/3761-Jade-Ave_Las-Cruces-NM-88012",
     "photo": "lofty-31.jpg",
     "rawMetrics": "$47.00/share · 54.5% avg yield",
     "valuation": "$313,600",
     "monthlyRent": "$5,379.77",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "52.37%",
+    "pagePrice": "$50.19/share"
   },
   {
     "id": 32,
