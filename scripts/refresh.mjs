@@ -69,7 +69,8 @@ async function lofty(grid) {
       if (rec.rawMetrics !== m) { rec.rawMetrics = m; }
       set(rec, "quote", m.match(/^\$[\d,.]+\/share/)[0], "price");
       const y = m.match(/([\d.]+%) avg yield/);
-      if (y) set(rec, "yieldText", y[1], "avg yield");
+      // HELD (Nov 30 8 PM): grid card figure matched Current Rental Yield, not Avg Rental Yield, on checked pages (217 W Stone St card 1.6% vs page avg 12.79% / current 1.61%). Avg yield is not written from cards until verified.
+      void y;
     } else report.warnings.push("unparsed card " + rec.name);
     rec.checkedAt = today;
   }
@@ -114,7 +115,7 @@ async function lofty(grid) {
       const d = detailFields(html);
       const m = raw ? raw[0] : null;
       listings.push({ id, name, platform: "Lofty", city: loc ? loc[1] : "", type: type || "Property", min: null, yieldPct: null, status: "Source listing",
-        quote: m ? m.match(/^\$[\d,.]+\/share/)[0] : "Not shown", yieldLabel: "avg yield", yieldText: (m && (m.match(/([\d.]+%) avg yield/) || [])[1]) || "Not shown",
+        quote: m ? m.match(/^\$[\d,.]+\/share/)[0] : "Not shown", yieldLabel: "avg yield", yieldText: "Not shown",
         source: url, photo, rawMetrics: m, valuation: d.valuation, monthlyRent: d.monthlyRent, checkedAt: today });
       report.added.push(name);
     } catch (e) { report.warnings.push("new listing failed: " + e.message); }
