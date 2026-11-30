@@ -78,7 +78,7 @@ const valuationNumber = (v: string | null) =>
   v ? Number(v.replace(/[^0-9.]/g, "")) : 0;
 /** Yield text to show: Lofty avg yield is shown only once verified against the property page. */
 const yieldShown = (l: Listing): string =>
-  l.platform === "Lofty" && l.yieldVerified !== true ? "Unverified, being re-checked" : l.yieldText;
+  l.platform === "Lofty" && l.yieldVerified !== true ? "Unverified" : l.yieldText;
 
 /** Stated gross rent vs published value for a listing; null when the
  *  listing does not publish both figures. */
