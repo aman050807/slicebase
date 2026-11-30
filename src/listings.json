@@ -410,12 +410,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$39.00/share",
+    "quote": "$38.99/share",
     "yieldLabel": "avg yield",
     "yieldText": "14.87%",
     "source": "https://www.lofty.ai/property_deal/581-San-Francisco-St_Las-Cruces-NM-88001",
     "photo": "lofty-19.jpg",
-    "rawMetrics": "$39.00/share",
+    "rawMetrics": "$38.99/share",
     "valuation": "$286,250",
     "monthlyRent": "$1,208.37",
     "checkedAt": "2026-11-30",
@@ -726,14 +726,16 @@
     "status": "Source listing",
     "quote": "$54.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "7.3%",
+    "yieldText": "7.33%",
     "source": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077",
     "photo": "lofty-33.jpg",
     "rawMetrics": "$54.00/share · 6.4% avg yield",
     "valuation": "$259,800",
     "monthlyRent": "$1,578.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "6.48%",
+    "pagePrice": "$55.35/share"
   },
   {
     "id": 34,
@@ -746,14 +748,16 @@
     "status": "Source listing",
     "quote": "$49.22/share",
     "yieldLabel": "avg yield",
-    "yieldText": "12.6%",
+    "yieldText": "12.69%",
     "source": "https://www.lofty.ai/property_deal/12615-Jackson-Ave_Grandview-MO-64030",
     "photo": "lofty-34.jpg",
     "rawMetrics": "$49.22/share · 13.8% avg yield",
     "valuation": "$1,352,100",
     "monthlyRent": "$12,322.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "13.8%",
+    "pagePrice": "$50.45/share"
   },
   {
     "id": 35,
@@ -766,7 +770,7 @@
     "status": "Source listing",
     "quote": "$62.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "22.5%",
+    "yieldText": "22.52%",
     "source": "https://www.lofty.ai/property_deal/2221-E-Chase-St_Baltimore-MD-21213",
     "photo": "lofty-35.jpg",
     "rawMetrics": "$62.00/share",
@@ -774,7 +778,9 @@
     "monthlyRent": "$7.93",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$63.53/share"
   },
   {
     "id": 36,
@@ -787,7 +793,7 @@
     "status": "Source listing",
     "quote": "$49.99/share",
     "yieldLabel": "avg yield",
-    "yieldText": "6.4%",
+    "yieldText": "6.46%",
     "source": "https://www.lofty.ai/property_deal/800-Embassy-Drive-Unit-202_Austin-TX-78702",
     "photo": "lofty-36.jpg",
     "rawMetrics": "$49.99/share",
@@ -795,7 +801,9 @@
     "monthlyRent": "$2,962.71",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$51.23/share"
   },
   {
     "id": 37,
@@ -808,7 +816,7 @@
     "status": "Source listing",
     "quote": "$41.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.8%",
+    "yieldText": "9.82%",
     "source": "https://www.lofty.ai/property_deal/217-McClallen-Dr_Killington-VT-05751",
     "photo": "lofty-37.jpg",
     "rawMetrics": "$41.00/share",
@@ -816,7 +824,9 @@
     "monthlyRent": "$4,504.98",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$42.01/share"
   },
   {
     "id": 38,
@@ -829,7 +839,7 @@
     "status": "Source listing",
     "quote": "$44.99/share",
     "yieldLabel": "avg yield",
-    "yieldText": "7.3%",
+    "yieldText": "7.33%",
     "source": "https://www.lofty.ai/property_deal/172-OH-53_McCutchenville-OH-44844",
     "photo": "lofty-38.jpg",
     "rawMetrics": "$44.99/share",
@@ -837,7 +847,9 @@
     "monthlyRent": "$1,266.80",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$46.11/share"
   },
   {
     "id": 39,
@@ -850,14 +862,16 @@
     "status": "Source listing",
     "quote": "$53.50/share",
     "yieldLabel": "avg yield",
-    "yieldText": "14.5%",
+    "yieldText": "14.57%",
     "source": "https://www.lofty.ai/property_deal/9901-E-Evans-Ave-Unit-4C_Aurora-CO-80247",
     "photo": "lofty-39.jpg",
     "rawMetrics": "$53.50/share · 9.9% avg yield",
     "valuation": "$317,850",
     "monthlyRent": "$1,595.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "9.92%",
+    "pagePrice": "$54.83/share"
   },
   {
     "id": 40,
@@ -1114,12 +1128,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$40.00/share",
+    "quote": "$39.49/share",
     "yieldLabel": "avg yield",
     "yieldText": "3.0%",
     "source": "https://www.lofty.ai/property_deal/542-Sumner-St_Akron-OH-44304",
     "photo": "lofty-52.jpg",
-    "rawMetrics": "$40.00/share · 7.1% avg yield",
+    "rawMetrics": "$39.49/share · 7.2% avg yield",
     "valuation": "$142,643.76",
     "monthlyRent": "$1,095.00",
     "checkedAt": "2026-11-30",
