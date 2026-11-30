@@ -706,14 +706,16 @@
     "status": "Source listing",
     "quote": "$47.75/share",
     "yieldLabel": "avg yield",
-    "yieldText": "6.6%",
+    "yieldText": "6.64%",
     "source": "https://www.lofty.ai/property_deal/1411-Clarke-Ave-SW_Roanoke-VA-24016",
     "photo": "lofty-32.jpg",
     "rawMetrics": "$47.75/share",
     "valuation": "$362,400",
     "monthlyRent": "$2,250.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$48.94/share"
   },
   {
     "id": 33,
@@ -884,14 +886,16 @@
     "status": "Source listing",
     "quote": "$150.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "13.0%",
+    "yieldText": "13%",
     "source": "https://www.lofty.ai/property_deal/8848-N-95th-St-K_Milwaukee-WI-53224",
     "photo": "lofty-40.jpg",
     "rawMetrics": "$150.00/share · 3.8% avg yield",
     "valuation": "$68,850",
     "monthlyRent": "$1,350.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "4.61%",
+    "pagePrice": "$128.12/share"
   },
   {
     "id": 41,
@@ -904,14 +908,16 @@
     "status": "Source listing",
     "quote": "$54.41/share",
     "yieldLabel": "avg yield",
-    "yieldText": "10.3%",
+    "yieldText": "10.34%",
     "source": "https://www.lofty.ai/property_deal/13596-SW-Mapleview-Ln_Tigard-Oregon-97224",
     "photo": "lofty-41.jpg",
     "rawMetrics": "$54.41/share · 7.0% avg yield",
     "valuation": "$658,800",
     "monthlyRent": "$4,256.86",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "7.02%",
+    "pagePrice": "$55.77/share"
   },
   {
     "id": 42,
@@ -924,14 +930,16 @@
     "status": "Source listing",
     "quote": "$56.20/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.1%",
+    "yieldText": "9.18%",
     "source": "https://www.lofty.ai/property_deal/10828-Pluton-St_Norwalk-CA-90650",
     "photo": "lofty-42.jpg",
     "rawMetrics": "$56.20/share · 7.0% avg yield",
     "valuation": "$848,400",
     "monthlyRent": "$5,000.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "7.09%",
+    "pagePrice": "$57.60/share"
   },
   {
     "id": 43,
@@ -944,7 +952,7 @@
     "status": "Source listing",
     "quote": "$29.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.0%",
+    "yieldText": "9.08%",
     "source": "https://www.lofty.ai/property_deal/326-332-S-Alcott-St_Denver-CO-80219",
     "photo": "lofty-43.jpg",
     "rawMetrics": "$29.00/share",
@@ -952,7 +960,9 @@
     "monthlyRent": "$6,040.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$29.72/share"
   },
   {
     "id": 44,
@@ -965,7 +975,7 @@
     "status": "Source listing",
     "quote": "$50.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "12.3%",
+    "yieldText": "12.35%",
     "source": "https://www.lofty.ai/property_deal/395-Main-St_Tiffin-OH-44883",
     "photo": "lofty-44.jpg",
     "rawMetrics": "$50.00/share",
@@ -973,7 +983,9 @@
     "monthlyRent": "$1,500.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$51.25/share"
   },
   {
     "id": 45,
@@ -986,14 +998,16 @@
     "status": "Source listing",
     "quote": "$49.94/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.9%",
+    "yieldText": "5.92%",
     "source": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
     "photo": "lofty-45.jpg",
     "rawMetrics": "$49.94/share · 1.3% avg yield",
     "valuation": "$191,300",
     "monthlyRent": "$1,410.09",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "1.33%",
+    "pagePrice": "$51.18/share"
   },
   {
     "id": 46,
@@ -1006,14 +1020,16 @@
     "status": "Source listing",
     "quote": "$109.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "14.2%",
+    "yieldText": "14.25%",
     "source": "https://www.lofty.ai/property_deal/516-E-2nd-St_The-Dalles-OR-97058",
     "photo": "lofty-46.jpg",
     "rawMetrics": "$109.00/share · 6.8% avg yield",
     "valuation": "$312,000",
     "monthlyRent": "$2,500.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "6.83%",
+    "pagePrice": "$111.72/share"
   },
   {
     "id": 47,
@@ -1457,12 +1473,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$21.00/share",
+    "quote": "$25.00/share",
     "yieldLabel": "avg yield",
     "yieldText": "1.9%",
     "source": "https://www.lofty.ai/property_deal/1456-W-85th-St_Cleveland-OH-44102",
     "photo": "lofty-68.jpg",
-    "rawMetrics": "$21.00/share",
+    "rawMetrics": "$25.00/share",
     "valuation": "$212,100",
     "monthlyRent": "$2,245.62",
     "checkedAt": "2026-11-30",
