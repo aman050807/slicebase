@@ -1156,14 +1156,16 @@
     "status": "Source listing",
     "quote": "$39.49/share",
     "yieldLabel": "avg yield",
-    "yieldText": "3.0%",
+    "yieldText": "3.01%",
     "source": "https://www.lofty.ai/property_deal/542-Sumner-St_Akron-OH-44304",
     "photo": "lofty-52.jpg",
     "rawMetrics": "$39.49/share · 3.0% avg yield · 14% Overvalued",
     "valuation": "$142,643.76",
     "monthlyRent": "$1,095.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "7.24%",
+    "pagePrice": "$40.47/share"
   },
   {
     "id": 53,
@@ -1222,7 +1224,7 @@
     "status": "Source listing",
     "quote": "$24.99/share",
     "yieldLabel": "avg yield",
-    "yieldText": "7.7%",
+    "yieldText": "7.77%",
     "source": "https://www.lofty.ai/property_deal/9583-Pagewood-Ave_St.-Louis-MO-63114",
     "photo": "lofty-55.jpg",
     "rawMetrics": "$24.99/share · 7.7% avg yield · 48% Undervalued",
@@ -1230,7 +1232,9 @@
     "monthlyRent": "$1,275.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$25.61/share"
   },
   {
     "id": 56,
@@ -1264,7 +1268,7 @@
     "status": "Source listing",
     "quote": "$16.50/share",
     "yieldLabel": "avg yield",
-    "yieldText": "4.0%",
+    "yieldText": "4.05%",
     "source": "https://www.lofty.ai/property_deal/8143-S-Sangamon-St_Chicago-IL-60620",
     "photo": "lofty-57.jpg",
     "rawMetrics": "$16.50/share · 4.0% avg yield · 14% Undervalued",
@@ -1272,7 +1276,9 @@
     "monthlyRent": "$2,798.50",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$16.91/share"
   },
   {
     "id": 58,
@@ -1285,14 +1291,16 @@
     "status": "Source listing",
     "quote": "$34.95/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.6%",
+    "yieldText": "5.69%",
     "source": "https://www.lofty.ai/property_deal/3976-Stillwood-Dr_Memphis-TN-38128",
     "photo": "lofty-58.jpg",
     "rawMetrics": "$34.95/share · 5.6% avg yield · 33% Undervalued",
     "valuation": "$203,787.05",
     "monthlyRent": "$1,135.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "5.98%",
+    "pagePrice": "$35.82/share"
   },
   {
     "id": 59,
@@ -1313,7 +1321,9 @@
     "monthlyRent": "$2,800.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$30.73/share"
   },
   {
     "id": 60,
@@ -1326,7 +1336,7 @@
     "status": "Source listing",
     "quote": "$19.99/share",
     "yieldLabel": "avg yield",
-    "yieldText": "2.9%",
+    "yieldText": "2.97%",
     "source": "https://www.lofty.ai/property_deal/Ohio-3-Property-Package_Akron-Ohio-44117",
     "photo": "lofty-60.jpg",
     "rawMetrics": "$19.99/share · 2.9% avg yield · 60% Undervalued",
@@ -1334,7 +1344,9 @@
     "monthlyRent": "$0.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$20.44/share"
   },
   {
     "id": 61,
@@ -1347,14 +1359,16 @@
     "status": "Source listing",
     "quote": "$39.99/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.5%",
+    "yieldText": "5.59%",
     "source": "https://www.lofty.ai/property_deal/14720-Ohio-Ave_Cleveland-OH-44128",
     "photo": "lofty-61.jpg",
     "rawMetrics": "$39.99/share · 5.5% avg yield · 28% Undervalued",
     "valuation": "$131,341.61",
     "monthlyRent": "$1,325.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "8.52%",
+    "pagePrice": "$41.00/share"
   },
   {
     "id": 62,
@@ -1367,7 +1381,7 @@
     "status": "Source listing",
     "quote": "$10.74/share",
     "yieldLabel": "avg yield",
-    "yieldText": "3.7%",
+    "yieldText": "3.75%",
     "source": "https://www.lofty.ai/property_deal/2094-W-34th-Place_Cleveland-OH-44113",
     "photo": "lofty-62.jpg",
     "rawMetrics": "$10.74/share · 3.7% avg yield · 78% Undervalued",
@@ -1375,7 +1389,9 @@
     "monthlyRent": "$0.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$11.00/share"
   },
   {
     "id": 63,
