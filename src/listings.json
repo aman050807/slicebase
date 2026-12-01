@@ -1404,14 +1404,16 @@
     "status": "Source listing",
     "quote": "$36.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "7.7%",
+    "yieldText": "7.76%",
     "source": "https://www.lofty.ai/property_deal/8202-Laurel-Ave_Raytown-MO-64138",
     "photo": "lofty-63.jpg",
     "rawMetrics": "$36.00/share · 7.7% avg yield · 0.32% Overvalued",
     "valuation": "$209,550",
     "monthlyRent": "$1,661.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "7.4%",
+    "pagePrice": "$36.90/share"
   },
   {
     "id": 64,
@@ -1424,13 +1426,15 @@
     "status": "Source listing",
     "quote": "$46.98/share",
     "yieldLabel": "avg yield",
-    "yieldText": "13.3%",
+    "yieldText": "13.35%",
     "source": "https://www.lofty.ai/property_deal/Earl-DAO_--",
     "photo": "lofty-64.jpg",
     "rawMetrics": "$46.98/share · 13.3% avg yield · 10% Overvalued",
     "valuation": null,
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "10.86%",
+    "pagePrice": "$48.15/share"
   },
   {
     "id": 65,
@@ -1443,14 +1447,16 @@
     "status": "Source listing",
     "quote": "$16.90/share",
     "yieldLabel": "avg yield",
-    "yieldText": "3.0%",
+    "yieldText": "3.01%",
     "source": "https://www.lofty.ai/property_deal/927-Euclid-Ave-Apt-10_Miami-Beach-FL-33139",
     "photo": "lofty-65.jpg",
     "rawMetrics": "$16.90/share · 3.0% avg yield · 66% Undervalued",
     "valuation": "$484,599.4",
     "monthlyRent": "$2,800.00",
     "checkedAt": "2026-11-30",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$17.32/share"
   },
   {
     "id": 66,
@@ -1463,7 +1469,7 @@
     "status": "Source listing",
     "quote": "$24.40/share",
     "yieldLabel": "avg yield",
-    "yieldText": "4.5%",
+    "yieldText": "4.58%",
     "source": "https://www.lofty.ai/property_deal/1278-E-187th-St_Cleveland-OH-44110",
     "photo": "lofty-66.jpg",
     "rawMetrics": "$24.40/share · 4.5% avg yield · 51% Undervalued",
@@ -1471,7 +1477,9 @@
     "monthlyRent": "$950.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$25.01/share"
   },
   {
     "id": 67,
@@ -1484,7 +1492,7 @@
     "status": "Source listing",
     "quote": "$50.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.3%",
+    "yieldText": "5.39%",
     "source": "https://www.lofty.ai/property_deal/6422-Mount-Ave_St.-Louis-MO-63121",
     "photo": "lofty-67.jpg",
     "rawMetrics": "$50.00/share · 5.3% avg yield · 25% Undervalued",
@@ -1492,7 +1500,9 @@
     "monthlyRent": "$1,100.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$51.25/share"
   },
   {
     "id": 68,
@@ -1505,7 +1515,7 @@
     "status": "Source listing",
     "quote": "$25.00/share",
     "yieldLabel": "avg yield",
-    "yieldText": "1.9%",
+    "yieldText": "1.94%",
     "source": "https://www.lofty.ai/property_deal/1456-W-85th-St_Cleveland-OH-44102",
     "photo": "lofty-68.jpg",
     "rawMetrics": "$25.00/share · 1.9% avg yield · 39% Undervalued",
@@ -1513,7 +1523,9 @@
     "monthlyRent": "$2,245.62",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$25.62/share"
   },
   {
     "id": 69,
@@ -1526,7 +1538,7 @@
     "status": "Source listing",
     "quote": "$37.46/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.3%",
+    "yieldText": "9.32%",
     "source": "https://www.lofty.ai/property_deal/15-Wilshire-Blvd_Lubbock-TX-79416",
     "photo": "lofty-69.jpg",
     "rawMetrics": "$37.46/share · 9.3% avg yield · 12% Undervalued",
@@ -1534,7 +1546,9 @@
     "monthlyRent": "$0.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$37.91/share"
   },
   {
     "id": 70,
@@ -1555,7 +1569,9 @@
     "monthlyRent": "$0.00",
     "checkedAt": "2026-11-30",
     "rentNote": "Not paying rent right now",
-    "yieldVerified": false
+    "yieldVerified": true,
+    "yieldCurrent": "0%",
+    "pagePrice": "$11.68/share"
   },
   {
     "id": 71,
