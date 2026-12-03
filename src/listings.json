@@ -886,7 +886,7 @@
     "status": "Source listing",
     "quote": "$51.77/share",
     "yieldLabel": "avg yield",
-    "yieldText": "13%",
+    "yieldText": "12.93%",
     "source": "https://www.lofty.ai/property_deal/8848-N-95th-St-K_Milwaukee-WI-53224",
     "photo": "lofty-40.jpg",
     "rawMetrics": "$51.77/share · 12.9% avg yield · 3% Overvalued",
@@ -894,8 +894,8 @@
     "monthlyRent": "$1,350.00",
     "checkedAt": "2026-12-03",
     "yieldVerified": true,
-    "yieldCurrent": "4.61%",
-    "pagePrice": "$128.12/share"
+    "yieldCurrent": "5.76%",
+    "pagePrice": "$51.77/share"
   },
   {
     "id": 41,
@@ -1020,7 +1020,7 @@
     "status": "Source listing",
     "quote": "$46.94/share",
     "yieldLabel": "avg yield",
-    "yieldText": "14.25%",
+    "yieldText": "14.14%",
     "source": "https://www.lofty.ai/property_deal/516-E-2nd-St_The-Dalles-OR-97058",
     "photo": "lofty-46.jpg",
     "rawMetrics": "$46.94/share · 14.1% avg yield · 49% Undervalued",
@@ -1029,7 +1029,7 @@
     "checkedAt": "2026-12-03",
     "yieldVerified": true,
     "yieldCurrent": "6.83%",
-    "pagePrice": "$111.72/share"
+    "pagePrice": "$46.94/share"
   },
   {
     "id": 47,
@@ -1063,12 +1063,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$34.69/share",
+    "quote": "$39.56/share",
     "yieldLabel": "avg yield",
     "yieldText": "6.96%",
     "source": "https://www.lofty.ai/property_deal/8201-Madison-Ave_Cleveland-Ohio-44102",
     "photo": "lofty-48.jpg",
-    "rawMetrics": "$34.69/share · 7.0% avg yield · 20% Undervalued",
+    "rawMetrics": "$39.56/share · 7.0% avg yield · 9% Undervalued",
     "valuation": "$433,100",
     "monthlyRent": "$2,945.09",
     "checkedAt": "2026-12-03",
@@ -1087,7 +1087,7 @@
     "status": "Source listing",
     "quote": "$11.43/share",
     "yieldLabel": "avg yield",
-    "yieldText": "1.86%",
+    "yieldText": "1.82%",
     "source": "https://www.lofty.ai/property_deal/755-Robinwood-Dr_Florissant-MO-63033",
     "photo": "lofty-49.jpg",
     "rawMetrics": "$11.43/share · 1.8% avg yield · 80% Undervalued",
@@ -1097,7 +1097,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$49.69/share"
+    "pagePrice": "$11.43/share"
   },
   {
     "id": 50,
@@ -1110,7 +1110,7 @@
     "status": "Source listing",
     "quote": "$15.88/share",
     "yieldLabel": "avg yield",
-    "yieldText": "7.29%",
+    "yieldText": "7.18%",
     "source": "https://www.lofty.ai/property_deal/917-Pawnee-Ave_Memphis-TN-38109",
     "photo": "lofty-50.jpg",
     "rawMetrics": "$15.88/share · 7.1% avg yield · 70% Undervalued",
@@ -1120,7 +1120,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$36.79/share"
+    "pagePrice": "$15.88/share"
   },
   {
     "id": 51,
@@ -1313,7 +1313,7 @@
     "status": "Source listing",
     "quote": "$7.68/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.8%",
+    "yieldText": "9.48%",
     "source": "https://www.lofty.ai/property_deal/27-Pillar-Ln_Palm-Coast-FL-32164",
     "photo": "lofty-59.jpg",
     "rawMetrics": "$7.68/share · 9.4% avg yield · 80% Undervalued",
@@ -1323,7 +1323,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$30.73/share"
+    "pagePrice": "$7.68/share"
   },
   {
     "id": 60,
@@ -1426,15 +1426,15 @@
     "status": "Source listing",
     "quote": "$16.01/share",
     "yieldLabel": "avg yield",
-    "yieldText": "13.35%",
+    "yieldText": "13.86%",
     "source": "https://www.lofty.ai/property_deal/Earl-DAO_--",
     "photo": "lofty-64.jpg",
     "rawMetrics": "$16.01/share · 13.8% avg yield · 62% Undervalued",
     "valuation": null,
     "checkedAt": "2026-12-03",
     "yieldVerified": true,
-    "yieldCurrent": "10.86%",
-    "pagePrice": "$48.15/share"
+    "yieldCurrent": "10.97%",
+    "pagePrice": "$16.01/share"
   },
   {
     "id": 65,
@@ -1538,7 +1538,7 @@
     "status": "Source listing",
     "quote": "$13.74/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.32%",
+    "yieldText": "9%",
     "source": "https://www.lofty.ai/property_deal/15-Wilshire-Blvd_Lubbock-TX-79416",
     "photo": "lofty-69.jpg",
     "rawMetrics": "$13.74/share · 9.0% avg yield · 67% Undervalued",
@@ -1548,7 +1548,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$37.91/share"
+    "pagePrice": "$13.74/share"
   },
   {
     "id": 70,
@@ -1628,7 +1628,7 @@
     "status": "Source listing",
     "quote": "$7.17/share",
     "yieldLabel": "avg yield",
-    "yieldText": "2.72%",
+    "yieldText": "2.67%",
     "source": "https://www.lofty.ai/property_deal/15555-Millard-Ave_Markham-IL-60428",
     "photo": "lofty-73.jpg",
     "rawMetrics": "$7.17/share · 2.6% avg yield · 85% Undervalued",
@@ -1638,7 +1638,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$14.24/share"
+    "pagePrice": "$7.17/share"
   },
   {
     "id": 74,
@@ -1674,7 +1674,7 @@
     "status": "Source listing",
     "quote": "$10.25/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9%",
+    "yieldText": "8.57%",
     "source": "https://www.lofty.ai/property_deal/85-104-Alawa-Pl_Waianae-HI-96792",
     "photo": "lofty-75.jpg",
     "rawMetrics": "$10.25/share · 8.5% avg yield · 76% Undervalued",
@@ -1684,7 +1684,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$20.50/share"
+    "pagePrice": "$10.25/share"
   },
   {
     "id": 76,
@@ -1697,7 +1697,7 @@
     "status": "Source listing",
     "quote": "$12.81/share",
     "yieldLabel": "avg yield",
-    "yieldText": "2.4%",
+    "yieldText": "2.36%",
     "source": "https://www.lofty.ai/property_deal/9634-S-Green-St_Chicago-IL-60643",
     "photo": "lofty-76.jpg",
     "rawMetrics": "$12.81/share · 2.3% avg yield · 74% Undervalued",
@@ -1707,7 +1707,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$27.16/share"
+    "pagePrice": "$12.81/share"
   },
   {
     "id": 77,
