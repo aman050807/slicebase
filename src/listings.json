@@ -32,7 +32,7 @@
     "status": "Source listing",
     "quote": "$25.96/share",
     "yieldLabel": "avg yield",
-    "yieldText": "11.68%",
+    "yieldText": "11.34%",
     "source": "https://www.lofty.ai/property_deal/20-Sederholm-Path_Palm-Coast-FL-32164",
     "photo": "lofty-2.jpg",
     "rawMetrics": "$25.96/share · 11.3% avg yield · 37% Undervalued",
@@ -41,7 +41,7 @@
     "checkedAt": "2026-12-03",
     "yieldVerified": true,
     "yieldCurrent": "1.04%",
-    "pagePrice": "$40.47/share"
+    "pagePrice": "$25.96/share"
   },
   {
     "id": 3,
@@ -187,12 +187,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$25.64/share",
+    "quote": "$27.36/share",
     "yieldLabel": "avg yield",
     "yieldText": "5.09%",
     "source": "https://www.lofty.ai/property_deal/333-Illinois-Ave_Lorain-Ohio-44052",
     "photo": "lofty-9.jpg",
-    "rawMetrics": "$25.64/share · 5.0% avg yield · 11% Undervalued",
+    "rawMetrics": "$27.36/share · 5.0% avg yield · 5% Undervalued",
     "valuation": "$245,399.33",
     "monthlyRent": "$2,230.00",
     "checkedAt": "2026-12-03",
@@ -481,7 +481,7 @@
     "status": "Source listing",
     "quote": "$17.99/share",
     "yieldLabel": "avg yield",
-    "yieldText": "11.83%",
+    "yieldText": "11.49%",
     "source": "https://www.lofty.ai/property_deal/88-Madison-Ave_Albany-NY-12202",
     "photo": "lofty-22.jpg",
     "rawMetrics": "$17.99/share · 11.4% avg yield · 64% Undervalued",
@@ -491,7 +491,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$29.67/share"
+    "pagePrice": "$17.99/share"
   },
   {
     "id": 23,
@@ -526,7 +526,7 @@
     "status": "Source listing",
     "quote": "$23.33/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.53%",
+    "yieldText": "9.21%",
     "source": "https://www.lofty.ai/property_deal/503-Colorado-Street-Unit-4_Lawrence-KS-66044",
     "photo": "lofty-24.jpg",
     "rawMetrics": "$23.33/share · 9.2% avg yield · 50% Undervalued",
@@ -536,7 +536,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$41.20/share"
+    "pagePrice": "$23.33/share"
   },
   {
     "id": 25,
@@ -549,7 +549,7 @@
     "status": "Source listing",
     "quote": "$26.33/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.55%",
+    "yieldText": "5.46%",
     "source": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141",
     "photo": "lofty-25.jpg",
     "rawMetrics": "$26.33/share · 5.4% avg yield · 52% Undervalued",
@@ -559,7 +559,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$49.59/share"
+    "pagePrice": "$26.33/share"
   },
   {
     "id": 26,
@@ -841,7 +841,7 @@
     "status": "Source listing",
     "quote": "$30.67/share",
     "yieldLabel": "avg yield",
-    "yieldText": "7.33%",
+    "yieldText": "6.94%",
     "source": "https://www.lofty.ai/property_deal/172-OH-53_McCutchenville-OH-44844",
     "photo": "lofty-38.jpg",
     "rawMetrics": "$30.67/share · 6.9% avg yield · 37% Undervalued",
@@ -851,7 +851,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$46.11/share"
+    "pagePrice": "$30.67/share"
   },
   {
     "id": 39,
@@ -975,7 +975,7 @@
     "status": "Source listing",
     "quote": "$34.26/share",
     "yieldLabel": "avg yield",
-    "yieldText": "12.35%",
+    "yieldText": "11.7%",
     "source": "https://www.lofty.ai/property_deal/395-Main-St_Tiffin-OH-44883",
     "photo": "lofty-44.jpg",
     "rawMetrics": "$34.26/share · 11.7% avg yield · 25% Undervalued",
@@ -985,7 +985,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$51.25/share"
+    "pagePrice": "$34.26/share"
   },
   {
     "id": 45,
@@ -1042,7 +1042,7 @@
     "status": "Source listing",
     "quote": "$8.46/share",
     "yieldLabel": "avg yield",
-    "yieldText": "8.41%",
+    "yieldText": "8.06%",
     "source": "https://www.lofty.ai/property_deal/5604-Brownfield-Dr-(32-Units)_Lubbock-TX-79414",
     "photo": "lofty-47.jpg",
     "rawMetrics": "$8.46/share · 8.0% avg yield · 14% Undervalued",
@@ -1052,7 +1052,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$14.71/share"
+    "pagePrice": "$8.46/share"
   },
   {
     "id": 48,
@@ -1479,7 +1479,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$25.01/share"
+    "pagePrice": "$16.91/share"
   },
   {
     "id": 67,
@@ -1559,19 +1559,19 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$7.58/share",
+    "quote": "$9.06/share",
     "yieldLabel": "avg yield",
-    "yieldText": "7.5%",
+    "yieldText": "7.37%",
     "source": "https://www.lofty.ai/property_deal/432-W-Peebles-Rd_Memphis-TN-38109",
     "photo": "lofty-70.jpg",
-    "rawMetrics": "$7.58/share · 7.3% avg yield · 82% Undervalued",
+    "rawMetrics": "$9.06/share · 7.3% avg yield · 79% Undervalued",
     "valuation": "$94,861",
     "monthlyRent": "$0.00",
     "checkedAt": "2026-12-03",
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$11.68/share"
+    "pagePrice": "$9.06/share"
   },
   {
     "id": 71,
@@ -1606,7 +1606,7 @@
     "status": "Source listing",
     "quote": "$27.55/share",
     "yieldLabel": "avg yield",
-    "yieldText": "4.19%",
+    "yieldText": "4.16%",
     "source": "https://www.lofty.ai/property_deal/3493-W-119th-St_Cleveland-OH-44111",
     "photo": "lofty-72.jpg",
     "rawMetrics": "$27.55/share · 4.1% avg yield · 47% Undervalued",
@@ -1615,7 +1615,7 @@
     "checkedAt": "2026-12-03",
     "yieldVerified": true,
     "yieldCurrent": "2.33%",
-    "pagePrice": "$40.79/share"
+    "pagePrice": "$27.55/share"
   },
   {
     "id": 73,
