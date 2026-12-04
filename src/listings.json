@@ -119,12 +119,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$28.05/share",
+    "quote": "$30.23/share",
     "yieldLabel": "avg yield",
     "yieldText": "6.34%",
     "source": "https://www.lofty.ai/property_deal/110-Gardengate-Dr_Harvest-AL-35749",
     "photo": "lofty-6.jpg",
-    "rawMetrics": "$28.05/share · 6.3% avg yield · 38% Undervalued",
+    "rawMetrics": "$30.23/share · 6.3% avg yield · 34% Undervalued",
     "valuation": "$302,026",
     "monthlyRent": "$1,829.95",
     "checkedAt": "2026-12-04",
@@ -189,7 +189,7 @@
     "status": "Source listing",
     "quote": "$27.36/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.09%",
+    "yieldText": "5.01%",
     "source": "https://www.lofty.ai/property_deal/333-Illinois-Ave_Lorain-Ohio-44052",
     "photo": "lofty-9.jpg",
     "rawMetrics": "$27.36/share · 5.0% avg yield · 5% Undervalued",
@@ -199,7 +199,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$30.68/share"
+    "pagePrice": "$27.36/share"
   },
   {
     "id": 10,
@@ -278,7 +278,7 @@
     "status": "Source listing",
     "quote": "$24.60/share",
     "yieldLabel": "avg yield",
-    "yieldText": "4.72%",
+    "yieldText": "4.75%",
     "source": "https://www.lofty.ai/property_deal/5541-S-Peoria-St_Chicago-IL-60621",
     "photo": "lofty-13.jpg",
     "rawMetrics": "$24.60/share · 4.7% avg yield · 42% Undervalued",
@@ -287,7 +287,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "3.48%",
-    "pagePrice": "$26.62/share"
+    "pagePrice": "$24.60/share"
   },
   {
     "id": 14,
@@ -367,7 +367,7 @@
     "status": "Source listing",
     "quote": "$59.05/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.53%",
+    "yieldText": "5.22%",
     "source": "https://www.lofty.ai/property_deal/62-Liberty-St_Tiffin-OH-44883",
     "photo": "lofty-17.jpg",
     "rawMetrics": "$59.05/share · 5.2% avg yield · 18% Overvalued",
@@ -377,7 +377,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$54.32/share"
+    "pagePrice": "$59.05/share"
   },
   {
     "id": 18,
@@ -570,12 +570,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$42.96/share",
+    "quote": "$49.71/share",
     "yieldLabel": "avg yield",
     "yieldText": "9.17%",
     "source": "https://www.lofty.ai/property_deal/999-Canyon-Rd_Ogden-UT-84404",
     "photo": "lofty-26.jpg",
-    "rawMetrics": "$42.96/share · 9.1% avg yield · 0.65% Undervalued",
+    "rawMetrics": "$49.71/share · 9.1% avg yield · 14% Overvalued",
     "valuation": "$543,550",
     "monthlyRent": "$2,250.00",
     "checkedAt": "2026-12-04",
@@ -594,7 +594,7 @@
     "status": "Source listing",
     "quote": "$36.27/share",
     "yieldLabel": "avg yield",
-    "yieldText": "6.05%",
+    "yieldText": "6.08%",
     "source": "https://www.lofty.ai/property_deal/723-12th-St_Moline-IL-61265",
     "photo": "lofty-27.jpg",
     "rawMetrics": "$36.27/share · 6.0% avg yield · 21% Undervalued",
@@ -603,7 +603,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "5.56%",
-    "pagePrice": "$40.95/share"
+    "pagePrice": "$36.27/share"
   },
   {
     "id": 28,
@@ -616,7 +616,7 @@
     "status": "Source listing",
     "quote": "$45.04/share",
     "yieldLabel": "avg yield",
-    "yieldText": "7.05%",
+    "yieldText": "6.92%",
     "source": "https://www.lofty.ai/property_deal/3427-Sturdevant-St_Davenport-IA-52806",
     "photo": "lofty-28.jpg",
     "rawMetrics": "$45.04/share · 6.9% avg yield · 37% Undervalued",
@@ -626,7 +626,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$49.13/share"
+    "pagePrice": "$45.04/share"
   },
   {
     "id": 29,
@@ -748,12 +748,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$50.45/share",
+    "quote": "$49.58/share",
     "yieldLabel": "avg yield",
     "yieldText": "12.69%",
     "source": "https://www.lofty.ai/property_deal/12615-Jackson-Ave_Grandview-MO-64030",
     "photo": "lofty-34.jpg",
-    "rawMetrics": "$50.45/share · 12.7% avg yield · 8% Undervalued",
+    "rawMetrics": "$49.58/share · 12.7% avg yield · 10% Undervalued",
     "valuation": "$1,352,100",
     "monthlyRent": "$12,322.00",
     "checkedAt": "2026-12-04",
@@ -818,7 +818,7 @@
     "status": "Source listing",
     "quote": "$37.69/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.82%",
+    "yieldText": "9.48%",
     "source": "https://www.lofty.ai/property_deal/217-McClallen-Dr_Killington-VT-05751",
     "photo": "lofty-37.jpg",
     "rawMetrics": "$37.69/share · 9.4% avg yield · 36% Overvalued",
@@ -828,7 +828,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$42.01/share"
+    "pagePrice": "$37.69/share"
   },
   {
     "id": 38,
@@ -952,7 +952,7 @@
     "status": "Source listing",
     "quote": "$27.36/share",
     "yieldLabel": "avg yield",
-    "yieldText": "9.08%",
+    "yieldText": "8.71%",
     "source": "https://www.lofty.ai/property_deal/326-332-S-Alcott-St_Denver-CO-80219",
     "photo": "lofty-43.jpg",
     "rawMetrics": "$27.36/share · 8.7% avg yield · 35% Undervalued",
@@ -962,7 +962,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$29.72/share"
+    "pagePrice": "$27.36/share"
   },
   {
     "id": 44,
@@ -998,7 +998,7 @@
     "status": "Source listing",
     "quote": "$45.93/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.92%",
+    "yieldText": "4.62%",
     "source": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
     "photo": "lofty-45.jpg",
     "rawMetrics": "$45.93/share · 4.6% avg yield · 8% Undervalued",
@@ -1007,7 +1007,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "1.33%",
-    "pagePrice": "$51.18/share"
+    "pagePrice": "$41.02/share"
   },
   {
     "id": 46,
@@ -1063,12 +1063,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$39.56/share",
+    "quote": "$35.91/share",
     "yieldLabel": "avg yield",
     "yieldText": "6.96%",
     "source": "https://www.lofty.ai/property_deal/8201-Madison-Ave_Cleveland-Ohio-44102",
     "photo": "lofty-48.jpg",
-    "rawMetrics": "$39.56/share · 7.0% avg yield · 9% Undervalued",
+    "rawMetrics": "$35.91/share · 7.0% avg yield · 17% Undervalued",
     "valuation": "$433,100",
     "monthlyRent": "$2,945.09",
     "checkedAt": "2026-12-04",
@@ -1456,7 +1456,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$13.32/share"
+    "pagePrice": "$15.00/share"
   },
   {
     "id": 66,
@@ -1651,7 +1651,7 @@
     "status": "Source listing",
     "quote": "$37.92/share",
     "yieldLabel": "avg yield",
-    "yieldText": "5.14%",
+    "yieldText": "5.05%",
     "source": "https://www.lofty.ai/property_deal/615-Rose-Ln_Davenport-IA-52802",
     "photo": "lofty-74.jpg",
     "rawMetrics": "$37.92/share · 5.0% avg yield · 33% Undervalued",
@@ -1661,7 +1661,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$41.51/share"
+    "pagePrice": "$37.92/share"
   },
   {
     "id": 75,
