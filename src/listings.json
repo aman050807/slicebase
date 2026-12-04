@@ -52,12 +52,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$45.41/share",
+    "quote": "$46.14/share",
     "yieldLabel": "avg yield",
     "yieldText": "15.43%",
     "source": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203",
     "photo": "lofty-3.jpg",
-    "rawMetrics": "$45.41/share · 15.4% avg yield · 3% Overvalued",
+    "rawMetrics": "$46.14/share · 15.4% avg yield · 5% Overvalued",
     "valuation": "$465,150",
     "monthlyRent": "$2,039.58",
     "checkedAt": "2026-12-04",
@@ -76,7 +76,7 @@
     "status": "Source listing",
     "quote": "$40.63/share",
     "yieldLabel": "avg yield",
-    "yieldText": "10.55%",
+    "yieldText": "10.42%",
     "source": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254",
     "photo": "lofty-4.jpg",
     "rawMetrics": "$40.63/share · 10.4% avg yield · 18% Undervalued",
@@ -84,8 +84,8 @@
     "monthlyRent": "$12,557.47",
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
-    "yieldCurrent": "8.73%",
-    "pagePrice": "$40.11/share"
+    "yieldCurrent": "8.78%",
+    "pagePrice": "$40.63/share"
   },
   {
     "id": 5,
@@ -130,7 +130,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "7.04%",
-    "pagePrice": "$30.23/share"
+    "pagePrice": "$27.67/share"
   },
   {
     "id": 7,
@@ -390,7 +390,7 @@
     "status": "Source listing",
     "quote": "$49.61/share",
     "yieldLabel": "avg yield",
-    "yieldText": "17.68%",
+    "yieldText": "17.34%",
     "source": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201",
     "photo": "lofty-18.jpg",
     "rawMetrics": "$49.61/share · 17.3% avg yield · 0.77% Undervalued",
@@ -398,8 +398,8 @@
     "monthlyRent": "$5,163.47",
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
-    "yieldCurrent": "9.34%",
-    "pagePrice": "$49.71/share"
+    "yieldCurrent": "9.36%",
+    "pagePrice": "$49.61/share"
   },
   {
     "id": 19,
@@ -839,12 +839,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$30.67/share",
+    "quote": "$36.58/share",
     "yieldLabel": "avg yield",
     "yieldText": "6.94%",
     "source": "https://www.lofty.ai/property_deal/172-OH-53_McCutchenville-OH-44844",
     "photo": "lofty-38.jpg",
-    "rawMetrics": "$30.67/share · 6.9% avg yield · 37% Undervalued",
+    "rawMetrics": "$36.58/share · 6.9% avg yield · 25% Undervalued",
     "valuation": "$142,700",
     "monthlyRent": "$1,266.80",
     "checkedAt": "2026-12-04",
@@ -908,7 +908,7 @@
     "status": "Source listing",
     "quote": "$55.35/share",
     "yieldLabel": "avg yield",
-    "yieldText": "10.34%",
+    "yieldText": "10.3%",
     "source": "https://www.lofty.ai/property_deal/13596-SW-Mapleview-Ln_Tigard-Oregon-97224",
     "photo": "lofty-41.jpg",
     "rawMetrics": "$55.35/share · 10.3% avg yield · 6% Overvalued",
@@ -917,7 +917,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "7.02%",
-    "pagePrice": "$55.77/share"
+    "pagePrice": "$55.35/share"
   },
   {
     "id": 42,
@@ -1743,7 +1743,7 @@
     "status": "Source listing",
     "quote": "$29.17/share",
     "yieldLabel": "avg yield",
-    "yieldText": "2.68%",
+    "yieldText": "2.63%",
     "source": "https://www.lofty.ai/property_deal/428-Cross-St_Akron-OH-44311",
     "photo": "lofty-78.jpg",
     "rawMetrics": "$29.17/share · 2.6% avg yield · 30% Undervalued",
@@ -1753,7 +1753,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$29.12/share"
+    "pagePrice": "$29.17/share"
   },
   {
     "id": 79,
