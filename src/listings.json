@@ -30,12 +30,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$25.96/share",
+    "quote": "$27.04/share",
     "yieldLabel": "avg yield",
     "yieldText": "11.34%",
     "source": "https://www.lofty.ai/property_deal/20-Sederholm-Path_Palm-Coast-FL-32164",
     "photo": "lofty-2.jpg",
-    "rawMetrics": "$25.96/share · 11.3% avg yield · 37% Undervalued",
+    "rawMetrics": "$27.04/share · 11.3% avg yield · 35% Undervalued",
     "valuation": "$289,600",
     "monthlyRent": "$2,107.68",
     "checkedAt": "2026-12-04",
@@ -62,8 +62,8 @@
     "monthlyRent": "$2,039.58",
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
-    "yieldCurrent": "14.1%",
-    "pagePrice": "$45.41/share"
+    "yieldCurrent": "13.88%",
+    "pagePrice": "$46.14/share"
   },
   {
     "id": 4,
@@ -323,7 +323,7 @@
     "status": "Source listing",
     "quote": "$61.50/share",
     "yieldLabel": "avg yield",
-    "yieldText": "12.79%",
+    "yieldText": "12.68%",
     "source": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431",
     "photo": "lofty-15.jpg",
     "rawMetrics": "$61.50/share · 12.6% avg yield · 20% Overvalued",
@@ -331,7 +331,8 @@
     "monthlyRent": "$1,910.00",
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
-    "yieldCurrent": "1.61%"
+    "yieldCurrent": "1.61%",
+    "pagePrice": "$61.50/share"
   },
   {
     "id": 16,
@@ -851,7 +852,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$30.67/share"
+    "pagePrice": "$36.58/share"
   },
   {
     "id": 39,
