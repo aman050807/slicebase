@@ -10,7 +10,7 @@
     "status": "Source listing",
     "quote": "$48.80/share",
     "yieldLabel": "avg yield",
-    "yieldText": "6.92%",
+    "yieldText": "6.88%",
     "source": "https://www.lofty.ai/property_deal/2820-Rucker-Ave_Everett-WA-98201",
     "photo": "lofty-1.jpg",
     "rawMetrics": "$48.80/share · 6.8% avg yield · 4% Overvalued",
@@ -19,7 +19,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "5.63%",
-    "pagePrice": "$51.25/share"
+    "pagePrice": "$48.80/share"
   },
   {
     "id": 2,
@@ -98,7 +98,7 @@
     "status": "Source listing",
     "quote": "$13.08/share",
     "yieldLabel": "avg yield",
-    "yieldText": "4.11%",
+    "yieldText": "3.93%",
     "source": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202",
     "photo": "lofty-5.jpg",
     "rawMetrics": "$13.08/share · 3.9% avg yield · 44% Undervalued",
@@ -108,7 +108,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$13.86/share"
+    "pagePrice": "$13.08/share"
   },
   {
     "id": 6,
@@ -234,7 +234,7 @@
     "status": "Source listing",
     "quote": "$57.29/share",
     "yieldLabel": "avg yield",
-    "yieldText": "16.81%",
+    "yieldText": "16.58%",
     "source": "https://www.lofty.ai/property_deal/2305-N-156th-Pl_Shoreline-WA-98133",
     "photo": "lofty-11.jpg",
     "rawMetrics": "$57.29/share · 16.5% avg yield · 7% Overvalued",
@@ -242,8 +242,8 @@
     "monthlyRent": "$6,944.79",
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
-    "yieldCurrent": "10.43%",
-    "pagePrice": "$61.39/share"
+    "yieldCurrent": "10.44%",
+    "pagePrice": "$57.29/share"
   },
   {
     "id": 12,
@@ -298,12 +298,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$19.98/share",
+    "quote": "$16.60/share",
     "yieldLabel": "avg yield",
     "yieldText": "11.25%",
     "source": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401",
     "photo": "lofty-14.jpg",
-    "rawMetrics": "$19.98/share · 10.9% avg yield · 11% Undervalued",
+    "rawMetrics": "$16.60/share · 10.9% avg yield · 26% Undervalued",
     "valuation": "$627,000",
     "monthlyRent": "$3,280.62",
     "checkedAt": "2026-12-04",
@@ -412,7 +412,7 @@
     "status": "Source listing",
     "quote": "$36.99/share",
     "yieldLabel": "avg yield",
-    "yieldText": "14.87%",
+    "yieldText": "14.6%",
     "source": "https://www.lofty.ai/property_deal/581-San-Francisco-St_Las-Cruces-NM-88001",
     "photo": "lofty-19.jpg",
     "rawMetrics": "$36.99/share · 14.6% avg yield · 93% Overvalued",
@@ -422,7 +422,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$39.96/share"
+    "pagePrice": "$36.99/share"
   },
   {
     "id": 20,
@@ -504,7 +504,7 @@
     "status": "Source listing",
     "quote": "$58.87/share",
     "yieldLabel": "avg yield",
-    "yieldText": "13.3%",
+    "yieldText": "13.15%",
     "source": "https://www.lofty.ai/property_deal/5333-Ponte-Tresa-Dr_Austin-TX-78738",
     "photo": "lofty-23.jpg",
     "rawMetrics": "$58.87/share · 13.1% avg yield · 36% Overvalued",
@@ -513,7 +513,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "8.74%",
-    "pagePrice": "$54.85/share"
+    "pagePrice": "$58.87/share"
   },
   {
     "id": 24,
@@ -581,7 +581,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "5.85%",
-    "pagePrice": "$42.96/share"
+    "pagePrice": "$49.71/share"
   },
   {
     "id": 27,
@@ -639,7 +639,7 @@
     "status": "Source listing",
     "quote": "$39.97/share",
     "yieldLabel": "avg yield",
-    "yieldText": "17.02%",
+    "yieldText": "16.88%",
     "source": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001",
     "photo": "lofty-29.jpg",
     "rawMetrics": "$39.97/share · 16.8% avg yield · 9% Undervalued",
@@ -648,7 +648,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "1.38%",
-    "pagePrice": "$42.01/share"
+    "pagePrice": "$39.97/share"
   },
   {
     "id": 30,
@@ -996,12 +996,12 @@
     "min": null,
     "yieldPct": null,
     "status": "Source listing",
-    "quote": "$45.93/share",
+    "quote": "$41.02/share",
     "yieldLabel": "avg yield",
     "yieldText": "4.62%",
     "source": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
     "photo": "lofty-45.jpg",
-    "rawMetrics": "$45.93/share · 4.6% avg yield · 8% Undervalued",
+    "rawMetrics": "$41.02/share · 4.6% avg yield · 17% Undervalued",
     "valuation": "$191,300",
     "monthlyRent": "$1,410.09",
     "checkedAt": "2026-12-04",
@@ -1584,7 +1584,7 @@
     "status": "Source listing",
     "quote": "$32.12/share",
     "yieldLabel": "avg yield",
-    "yieldText": "2.05%",
+    "yieldText": "2.15%",
     "source": "https://www.lofty.ai/property_deal/1677-Walker-Ave_Memphis-TN-38114",
     "photo": "lofty-71.jpg",
     "rawMetrics": "$32.12/share · 2.1% avg yield · 35% Undervalued",
@@ -1593,7 +1593,7 @@
     "checkedAt": "2026-12-04",
     "yieldVerified": true,
     "yieldCurrent": "6.5%",
-    "pagePrice": "$30.73/share"
+    "pagePrice": "$32.12/share"
   },
   {
     "id": 72,
@@ -1684,7 +1684,7 @@
     "rentNote": "Not paying rent right now",
     "yieldVerified": true,
     "yieldCurrent": "0%",
-    "pagePrice": "$10.25/share"
+    "pagePrice": "$10.68/share"
   },
   {
     "id": 76,
